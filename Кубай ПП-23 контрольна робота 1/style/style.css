@@ -1,0 +1,414 @@
+/* --- ЗАГАЛЬНІ СТИЛІ ТА НАЛАШТУВАННЯ --- */
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6;
+    color: #333;
+    padding-top: 70px; /* Відступ для фіксованого хедера */
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- СТИЛІ ХЕДЕРА (ШАПКИ САЙТУ) --- */
+.main-header {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 15px 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.main-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #2c5d63;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo i {
+    font-size: 40px; /* Збільшуємо іконку дерева */
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    font-family: 'Oswald', sans-serif; /* Застосовуємо шрифт Oswald */
+    line-height: 1.1; /* Зменшуємо міжрядковий інтервал */
+}
+
+.logo-text-top {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.logo-text-bottom {
+    font-size: 18px;
+    font-weight: 500;
+    color: #1a3a3d; /* Темніший відтінок для слова "Info" */
+}
+
+.main-nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+}
+
+.main-nav li {
+    margin-left: 35px;
+    position: relative; /* Для випадаючого меню */
+}
+
+.main-nav a {
+    font-family: 'Oswald', sans-serif; /* Застосовуємо шрифт Oswald */
+    text-decoration: none;
+    color: #2c5d63;
+    font-weight: 500;
+    font-size: 16px;
+    padding: 8px 15px; /* Додаємо відступи */
+    border-radius: 5px; /* Додаємо заокруглення кутів */
+    transition: color 0.3s ease, background-color 0.3s ease; /* Оновлюємо анімацію */
+}
+
+.main-nav a:hover {
+    color: #088395;
+    background-color: #e9ecef; /* Додаємо колір фону при наведенні */
+}
+
+/* Стилі для випадаючого меню */
+/* Робимо стилі більш специфічними, щоб уникнути конфлікту з Bootstrap */
+.main-nav .dropdown-menu {
+    display: none; /* Ховаємо меню за замовчуванням */
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    border-radius: 4px;
+    padding: 10px 0;
+    list-style: none;
+    min-width: 180px;
+    z-index: 1001;
+}
+
+/* Показуємо меню при наведенні на батьківський елемент */
+.main-nav .dropdown:hover .dropdown-menu {
+    display: block; /* Показуємо меню */
+}
+
+.main-nav .dropdown-menu li {
+    margin: 0;
+}
+
+.main-nav .dropdown-menu a {
+    display: block;
+    padding: 8px 20px;
+    white-space: nowrap;
+}
+
+/* --- СТИЛІ СЕКЦІЙ --- */
+
+/* Секція з картою */
+.map-section {
+    width: 100%;
+}
+/* Прибираємо відступ під iframe з картою */
+.map-section iframe {
+    display: block;
+}
+
+.map-placeholder {
+    width: 100%;
+    height: 450px;
+    background-color: #e0e0e0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #777;
+    font-size: 20px;
+}
+
+/* Секція з галереєю */
+.gallery-section {
+    padding: 60px 0;
+}
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* Стилі для картки туру */
+.tour-card {
+    background-color: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.tour-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+.tour-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover; /* Зберігає пропорції, обрізаючи зайве */
+}
+
+.tour-card-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Дозволяє блоку розтягуватися, щоб заповнити простір */
+}
+
+/* Обгортка для мета-інформації */
+.tour-meta-wrapper {
+    display: flex;
+    gap: 8px; /* Зменшуємо відступ між блоками */
+    margin-bottom: 15px;
+    max-width: 70%; /* Збільшуємо ширину, щоб вміст не переносився */
+}
+
+/* Окремий контейнер для мета-інформації */
+.tour-meta-item {
+    display: flex;
+    align-items: center;
+    gap: 4px; /* Зменшуємо відступ */
+    background-color: #2c5d63; /* Темніший фон */
+    color: #fff;
+    padding: 4px 8px; /* Зменшуємо внутрішні відступи */
+    border-radius: 5px;
+    font-size: 12px; /* Зменшуємо шрифт */
+    flex: 1; /* Рівномірно розподіляє простір */
+    justify-content: center;
+    white-space: nowrap; /* Забороняємо перенос тексту */
+}
+
+.tour-card-content h3 {
+    margin-bottom: 15px;
+}
+
+.tour-card-content h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #2c5d63;
+    margin: 0 0 10px;
+}
+
+.tour-card-content p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.5;
+    margin-bottom: 15px; /* Зменшуємо відступ */
+    flex-grow: 1; /* Займає доступний простір, вирівнюючи кнопки */
+}
+
+/* Стилі для ціни */
+.tour-price {
+    font-size: 18px;
+    font-weight: 700;
+    color: #088395; /* Колір ціни */
+    text-align: left; /* Вирівнювання ціни по лівому краю */
+    margin-top: auto; /* Притискає ціну до низу картки */
+}
+
+
+/* Секція з контентом */
+.content-section {
+    padding: 0 0 60px;
+    text-align: center;
+}
+.text-block h2 {
+    font-size: 28px;
+    color: #2c5d63;
+    margin-bottom: 40px;
+}
+
+/* Контейнер для адаптивного відео 16:9 */
+.video-container {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    border-radius: 8px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    padding-top: 56.25%; /* Співвідношення сторін 16:9 (315 / 560 = 0.5625) */
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* --- Верхній футер з контактами --- */
+.top-footer {
+    background-color: #2c5d63; /* Колір як у футера */
+    color: #fff;
+    padding: 12px 0; /* Змінюємо вертикальні відступи */
+}
+
+.top-footer .container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.top-footer-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: #fff; /* Білий колір тексту */
+}
+
+.top-footer-item i {
+    font-size: 20px;
+    color: #088395; /* Яскравіший колір для іконок */
+}
+
+.top-footer-item a {
+    color: #fff; /* Білий колір посилань */
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.top-footer-item a:hover {
+    color: #cce3e8; /* Світліший колір при наведенні */
+}
+
+/* --- СТИЛІ ФУТЕРА (ПІДВАЛУ САЙТУ) --- */
+.main-footer {
+    background-color: #2c5d63;
+    color: white;
+    padding: 50px 0 20px;
+}
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 40px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    padding-bottom: 40px;
+}
+.footer-column {
+    flex: 1;
+    min-width: 200px;
+    text-align: center; /* Центруємо весь текст у колонках */
+}
+.footer-logo {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    display: inline-block;
+}
+.footer-about p, .footer-contact p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #cce3e8;
+}
+
+/* Обгортка для посилань в колонці "Про нас" */
+.footer-about-links {
+    margin: 15px 0; /* Оновлюємо відступи */
+}
+
+.footer-about-links a {
+    display: inline-block; /* Робимо посилання рядково-блоковими */
+    margin: 0 10px; /* Додаємо горизонтальні відступи */
+    color: #cce3e8;
+    text-decoration: none;
+    margin-bottom: 10px;
+    transition: color 0.3s ease;
+}
+
+.footer-about-links a:hover {
+    color: #ffffff;
+}
+
+/* Стиль для текстових посилань у футері */
+.footer-text-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: #cce3e8;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+.footer-text-link:hover {
+    color: #fff;
+}
+
+.footer-column h4 {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.footer-links li {
+    margin-bottom: 10px;
+}
+.footer-links a, .footer-contact a {
+    color: #cce3e8;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+.footer-links a:hover, .footer-contact a:hover {
+    color: #ffffff;
+}
+.social-icons {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    justify-content: center; /* Центруємо іконки */
+}
+.social-icons a {
+    display: block;
+    color: #cce3e8; /* Колір іконок, як у посилань */
+    font-size: 24px; /* Розмір іконок */
+    transition: transform 0.3s ease;
+}
+.social-icons a:hover {
+    transform: translateY(-3px);
+    color: #ffffff; /* Колір іконок при наведенні */
+}
+.footer-bottom {
+    text-align: center;
+}
+.footer-bottom p {
+    margin: 0;
+    font-size: 14px;
+    color: #cce3e8;
+}

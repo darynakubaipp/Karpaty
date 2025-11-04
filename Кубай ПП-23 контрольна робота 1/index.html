@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кубай Дарина ПП-23</title>
+    <!-- Фавікон у вигляді SVG-іконки дерева -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌳</text></svg>">
+
+    <!-- Підключення шрифтів з Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Підключення шрифту Oswald для меню та логотипу -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+
+    <!-- Підключення Bootstrap та Line Awesome -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://maxst.icons8.com/vue-static/landings/line-awesome/line-awesome/1.3.0/css/line-awesome.min.css">
+
+    <!-- Підключаємо новий файл стилів -->
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+    <!-- ==================== ХЕДЕР (ШАПКА САЙТУ) ==================== -->
+    <header class="main-header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i class="las la-tree"></i>
+                <div class="logo-text">
+                    <span class="logo-text-top">Karpaty</span>
+                    <span class="logo-text-bottom">Info</span>
+                </div>
+            </a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#">Відпочинок у Карпатах</a></li>
+                    <li><a href="#">Регіон</a></li>
+                    <li class="dropdown">
+                        <a href="#">Інформація</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">Популярні маршрути</a></li>
+                            <li><a href="#">Поради туристам</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ==================== ОСНОВНИЙ КОНТЕНТ СТОРІНКИ ==================== -->
+    <main>
+        <!-- Секція для карти на всю ширину -->
+        <section class="map-section">
+            <!-- Тут ви вставите свій код карти -->
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d541566.9353048736!2d24.1926030886978!3d48.243019560919294!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4736e023f0297b71%3A0xdd7b5b294d3d7595!2z0JrQsNGA0L_QsNGC0YHRjNC60LjQuSDQvdCw0YbRltC-0L3QsNC70YzQvdC40Lkg0L_RgNC40YDQvtC00L3QuNC5INC_0LDRgNC6!5e0!3m2!1suk!2sua!4v1762259126480!5m2!1suk!2sua" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
+
+        <!-- Смуга з контактами під картою -->
+        <div class="top-footer">
+            <div class="container">
+                <div class="top-footer-item">
+                    <i class="las la-map-marker"></i>
+                    <span>вул. Гірська, 1, с. Поляниця, Івано-Франківська обл.</span>
+                </div>
+                <div class="top-footer-item">
+                    <i class="las la-phone"></i>
+                    <a href="tel:+380991234567">+38 (099) 123-45-67</a>
+                </div>
+                <div class="top-footer-item">
+                    <i class="las la-envelope"></i>
+                    <a href="mailto:info@karpaty.info">info@karpaty.info</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Секція з галереєю картинок -->
+        <section class="gallery-section">
+            <div class="container">
+                <div class="gallery-grid">
+                    <!-- Картка 1 -->
+                    <div class="tour-card">
+                        <img src="images/villa1.jpg" alt="Готель Вершина">
+                        <div class="tour-card-content">
+                            <h3>Готель 'Вершина'</h3>
+                            <div class="tour-meta-wrapper">
+                                <div class="tour-meta-item"><i class="las la-user-friends"></i> 2-4 особи</div>
+                                <div class="tour-meta-item"><i class="las la-home"></i> 1 будинок</div>
+                            </div>
+                            <p>3 дні / 2 ночі, сніданки включено. Панорамний вид на гори.</p>
+                            <div class="tour-price">від 2500 грн</div>
+                        </div>
+                    </div>
+                    <!-- Картка 2 -->
+                    <div class="tour-card">
+                        <img src="images/villa2.jpg" alt="Похід на Говерлу">
+                        <div class="tour-card-content">
+                            <h3>Похід на Говерлу</h3>
+                            <div class="tour-meta-wrapper">
+                                <div class="tour-meta-item"><i class="las la-user-friends"></i> 1-10 осіб</div>
+                                <div class="tour-meta-item"><i class="las la-hiking"></i> Похід</div>
+                            </div>
+                            <p>1-денний тур з професійним гідом. Незабутні враження гарантовано.</p>
+                            <div class="tour-price">від 800 грн/особа</div>
+                        </div>
+                    </div>
+                    <!-- Картка 3 -->
+                    <div class="tour-card">
+                        <img src="images/villa3.jpg" alt="СПА-відпочинок">
+                        <div class="tour-card-content">
+                            <h3>СПА-відпочинок 'Релакс'</h3>
+                            <div class="tour-meta-wrapper">
+                                <div class="tour-meta-item"><i class="las la-user-friends"></i> 2-6 осіб</div>
+                                <div class="tour-meta-item"><i class="las la-home"></i> 2 будинки</div>
+                            </div>
+                            <p>Котеджі біля озера Синевир. Відновлення та гармонія з природою.</p>
+                            <div class="tour-price">від 3000 грн</div>
+                        </div>
+                    </div>
+                    <!-- Картка 4 -->
+                    <div class="tour-card">
+                        <img src="images/villa4.jpg" alt="Тур Смак Закарпаття">
+                        <div class="tour-card-content">
+                            <h3>Тур 'Смак Закарпаття'</h3>
+                            <div class="tour-meta-wrapper">
+                                <div class="tour-meta-item"><i class="las la-user-friends"></i> 1-15 осіб</div>
+                                <div class="tour-meta-item"><i class="las la-wine-glass-alt"></i> Дегустація</div>
+                            </div>
+                            <p>Гастрономічна подорож: дегустація місцевих вин та сирів.</p>
+                            <div class="tour-price">від 1200 грн/особа</div>
+                        </div>
+                    </div>
+                    <!-- Картка 5 -->
+                    <div class="tour-card">
+                        <img src="images/villa5.jpg" alt="Зимова казка в Буковелі">
+                        <div class="tour-card-content">
+                            <h3>Зимова казка в Буковелі</h3>
+                            <div class="tour-meta-wrapper">
+                                <div class="tour-meta-item"><i class="las la-user-friends"></i> 2-5 осіб</div>
+                                <div class="tour-meta-item"><i class="las la-home"></i> 1 будинок</div>
+                            </div>
+                            <p>Проживання в затишному шале біля гірськолижних підйомників.</p>
+                            <div class="tour-price">від 3500 грн</div>
+                        </div>
+                    </div>
+                    <!-- Картка 6 -->
+                    <div class="tour-card">
+                        <img src="images/villa6.jpg" alt="Еко-садиба">
+                        <div class="tour-card-content">
+                            <h3>Еко-садиба 'Тиша'</h3>
+                            <div class="tour-meta-wrapper">
+                                <div class="tour-meta-item"><i class="las la-user-friends"></i> 2-8 осіб</div>
+                                <div class="tour-meta-item"><i class="las la-home"></i> 3 будинки</div>
+                            </div>
+                            <p>Відпочинок далеко від міської метушні. Справжній карпатський колорит.</p>
+                            <div class="tour-price">від 2000 грн</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секція з текстом та відео -->
+        <section class="content-section">
+            <div class="container">
+                <div class="text-block">
+                    <h2>Карпати. Боржава. Похід через половину Боржави</h2>
+                </div>
+                <!-- Контейнер для адаптивного відео -->
+                <div class="video-container"><iframe width="560" height="315" src="https://www.youtube.com/embed/9_Yslac0zMk?si=3OG6_NT9efeCROS0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== ФУТЕР (ПІДВАЛ САЙТУ) ==================== -->
+    <div class="footer-wrapper">
+        <footer class="main-footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-column footer-about">
+                        <h4>Про Нас</h4>
+                        <div class="footer-about-links">
+                            <a href="https://www.booking.com/searchresults.uk.html?aid=816112&label=karpaty-exGmGhSuwIliGur4HT%2AOvQS744533324587%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atikwd-297179026049%3Alp9198108%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9Ye8F2ouj63ytW-R5QtONTts&gclid=Cj0KCQiA5abIBhCaARIsAM3-zFW9nUyJAvOL1zkqobksn8ZkEWRm8KgY8tcxvHQ65tcsZfo-OpS3xmcaAsLNEALw_wcB&dest_type=city&redirected=1&dest_id=900053859&source=city&redirected_from_city=1&keep_landing=1&sid=04e2216e3a28eaa165dad3702a4a9361&chal_t=1762261476459&force_referer=https%3A%2F%2Fwww.google.com%2F" target="_blank">Чому варто відвідати Карпати?</a>
+                            <a href="https://www.booking.com/searchresults.uk.html?aid=816112&label=karpaty-exGmGhSuwIliGur4HT%2AOvQS744533324587%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atikwd-297179026049%3Alp9198108%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9Ye8F2ouj63ytW-R5QtONTts&gclid=Cj0KCQiA5abIBhCaARIsAM3-zFW9nUyJAvOL1zkqobksn8ZkEWRm8KgY8tcxvHQ65tcsZfo-OpS3xmcaAsLNEALw_wcB&dest_type=city&redirected=1&dest_id=900053859&source=city&redirected_from_city=1&keep_landing=1&sid=04e2216e3a28eaa165dad3702a4a9361&chal_t=1762261476459&force_referer=https%3A%2F%2Fwww.google.com%2F" target="_blank">Історія та культура регіону</a>
+                        </div>
+                        <a href="https://www.booking.com/searchresults.uk.html?aid=816112&label=karpaty-exGmGhSuwIliGur4HT%2AOvQS744533324587%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atikwd-297179026049%3Alp9198108%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9Ye8F2ouj63ytW-R5QtONTts&gclid=Cj0KCQiA5abIBhCaARIsAM3-zFW9nUyJAvOL1zkqobksn8ZkEWRm8KgY8tcxvHQ65tcsZfo-OpS3xmcaAsLNEALw_wcB&dest_type=city&redirected=1&dest_id=900053859&source=city&redirected_from_city=1&keep_landing=1&sid=04e2216e3a28eaa165dad3702a4a9361&chal_t=1762261476459&force_referer=https%3A%2F%2Fwww.google.com%2F" class="footer-text-link" target="_blank">Бронювання</a>
+                    </div>
+                    <div class="footer-column footer-social">
+                        <h4>Ми у соціальних мережах</h4>
+                        <div class="social-icons">
+                            <a href="https://www.youtube.com" target="_blank" aria-label="Instagram"><i class="lab la-instagram"></i></a>
+                            <a href="https://www.youtube.com" target="_blank" aria-label="Facebook"><i class="lab la-facebook-f"></i></a>
+                            <a href="https://www.youtube.com" target="_blank" aria-label="Twitter"><i class="lab la-twitter"></i></a>
+                            <a href="https://www.youtube.com" target="_blank" aria-label="Telegram"><i class="lab la-telegram"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-column footer-links">
+                        <h4>Наші проекти</h4>
+                        <ul>
+                            <li><a href="https://www.booking.com/searchresults.uk.html?aid=816112&label=karpaty-exGmGhSuwIliGur4HT%2AOvQS744533324587%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atikwd-297179026049%3Alp9198108%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9Ye8F2ouj63ytW-R5QtONTts&gclid=Cj0KCQiA5abIBhCaARIsAM3-zFW9nUyJAvOL1zkqobksn8ZkEWRm8KgY8tcxvHQ65tcsZfo-OpS3xmcaAsLNEALw_wcB&dest_type=city&redirected=1&dest_id=900053859&source=city&redirected_from_city=1&keep_landing=1&sid=04e2216e3a28eaa165dad3702a4a9361&chal_t=1762261476459&force_referer=https%3A%2F%2Fwww.google.com%2F" target="_blank">Фотогалерея</a></li>
+                            <li><a href="https://www.booking.com/searchresults.uk.html?aid=816112&label=karpaty-exGmGhSuwIliGur4HT%2AOvQS744533324587%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atikwd-297179026049%3Alp9198108%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9Ye8F2ouj63ytW-R5QtONTts&gclid=Cj0KCQiA5abIBhCaARIsAM3-zFW9nUyJAvOL1zkqobksn8ZkEWRm8KgY8tcxvHQ65tcsZfo-OpS3xmcaAsLNEALw_wcB&dest_type=city&redirected=1&dest_id=900053859&source=city&redirected_from_city=1&keep_landing=1&sid=04e2216e3a28eaa165dad3702a4a9361&chal_t=1762261476459&force_referer=https%3A%2F%2Fwww.google.com%2F" target="_blank">Відео-звіти</a></li>
+                            <li><a href="https://www.booking.com/searchresults.uk.html?aid=816112&label=karpaty-exGmGhSuwIliGur4HT%2AOvQS744533324587%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atikwd-297179026049%3Alp9198108%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9Ye8F2ouj63ytW-R5QtONTts&gclid=Cj0KCQiA5abIBhCaARIsAM3-zFW9nUyJAvOL1zkqobksn8ZkEWRm8KgY8tcxvHQ65tcsZfo-OpS3xmcaAsLNEALw_wcB&dest_type=city&redirected=1&dest_id=900053859&source=city&redirected_from_city=1&keep_landing=1&sid=04e2216e3a28eaa165dad3702a4a9361&chal_t=1762261476459&force_referer=https%3A%2F%2Fwww.google.com%2F" target="_blank">Карта маршрутів</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; Кубай Дарина <a href="https://drive.google.com/drive/folders/1CYy1-OQxw1mltjydhEHwNiHZiLIas3Mm" target="_blank" class="footer-bottom-link">ПП-23</a>.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+</body>
+</html>
